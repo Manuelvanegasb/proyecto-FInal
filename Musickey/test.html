@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test — MusicKey</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Abrir menú"><span class="hamburger"></span></button>
+  <aside class="sidebar" role="navigation">
+    <div class="brand">
+      <div class="logo">MK</div>
+      <div>
+        <h2>MusicKey</h2>
+        <div style="color:var(--muted);font-size:.82rem">Descubre tu género</div>
+      </div>
+    </div>
+    <nav class="navlinks">
+      <a href="index.html">Inicio</a>
+      <a href="generos.html">Géneros</a>
+      <a href="test.html" class="active">Test</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="footer-note">© Manuel Vanegas 2025</div>
+  </aside>
+
+  <main>
+    <div class="container">
+      <div class="header-row">
+        <div>
+          <div class="page-title">Test Musical :)</div>
+          <div class="lead">5 preguntas - La musica nos conecta - descubre què ritmo lleva tu interior.</div>
+        </div>
+        <div>
+          <a href="generos.html" class="btn">Ver géneros</a>
+        </div>
+      </div>
+
+      <section class="test-stage" id="test-stage">
+        <div class="qcard">
+          <div class="qheader">
+            <div>Iniciando test</div>
+            <div class="progress"><i style="width:0%"></i></div>
+          </div>
+          <div class="question">Cargando preguntas...</div>
+        </div>
+      </section>
+
+      <div style="display:flex;justify-content:center;margin-top:1rem">
+        <a class="btn" href="test.html">Reiniciar</a>
+      </div>
+
+      <div class="site-footer">Cada nota revela quien eres. ¿Què melodìa te representa el dia de hoy?</div>
+    </div>
+  </main>
+</body>
+</html>

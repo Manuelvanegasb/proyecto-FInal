@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto — MusiQuiz</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Abrir menú"><span class="hamburger"></span></button>
+  <aside class="sidebar" role="navigation">
+    <div class="brand">
+      <div class="logo">MK</div>
+      <div>
+        <h2>MusiQuiz</h2>
+        <div style="color:var(--muted);font-size:.82rem">Hablemos</div>
+      </div>
+    </div>
+    <nav class="navlinks">
+      <a href="index.html">Inicio</a>
+      <a href="generos.html">Géneros</a>
+      <a href="test.html">Test</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+    <div class="footer-note">© Manuel Vanegas 2025</div>
+  </aside>
+
+  <main>
+    <div class="container">
+      <div class="header-row">
+        <div>
+          <div class="page-title">Contacto</div>
+          <div class="lead">¿Quieres personalizar algo o añadir más géneros? Escríbeme.</div>
+        </div>
+      </div>
+
+      <main style="margin-top:1rem">
+        <form id="contact-form" style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" required style="padding:.7rem;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--text)">
+
+          <label for="email">Correo</label>
+          <input id="email" type="email" required style="padding:.7rem;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--text)">
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="5" style="padding:.7rem;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--text)"></textarea>
+
+          <div style="display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem">
+            <button class="btn" type="submit">Enviar</button>
+            <button class="btn ghost" type="reset">Limpiar</button>
+          </div>
+
+          <p id="respuesta" style="color:var(--muted);margin-top:.6rem"></p>
+        </form>
+      </main>
+
+      <div class="site-footer">Todo aporte es agradecido.</div>
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById('contact-form')
+    form.addEventListener('submit', (e) => {
+      e.preventDefault()
+      const nombre = document.getElementById('nombre').value.trim()
+      const email = document.getElementById('email').value.trim()
+      const mensaje = document.getElementById('mensaje').value.trim()
+      const res = document.getElementById('respuesta')
+      if(!nombre || !email || !mensaje){res.textContent = 'Completa todos los campos';return}
+      res.textContent = 'Gracias, mensaje enviado.'
+      form.reset()
+    })
+  </script>
+</body>
+</html>
